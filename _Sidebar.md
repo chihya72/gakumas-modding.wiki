@@ -3,7 +3,7 @@
 ## 新手入门
 - [01　安装插件与 Runtime](https://github.com/chihya72/gakumas-modding/wiki/1-%E5%AE%89%E8%A3%85%E4%B8%8E%E8%B5%84%E6%BA%90)
 - [02　下载和设置资源库](https://github.com/chihya72/gakumas-modding/wiki/2-%E6%8F%92%E4%BB%B6%E8%B4%9F%E8%B4%A3%E4%BB%80%E4%B9%88)
-- [03　抓帧与查找目标模型](https://github.com/chihya72/gakumas-modding/wiki/14-%E6%8A%93%E5%B8%A7%E4%B8%8E%E6%A8%A1%E5%9E%8B%E6%9F%A5%E6%89%BE)
+- [03　按名称查找目标模型](https://github.com/chihya72/gakumas-modding/wiki/14-%E6%8A%93%E5%B8%A7%E4%B8%8E%E6%A8%A1%E5%9E%8B%E6%9F%A5%E6%89%BE)
 - [04　制作第一个服装 MOD](https://github.com/chihya72/gakumas-modding/wiki/3-%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B-body)
 
 ## 五阶段制作

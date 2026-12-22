@@ -1,17 +1,27 @@
 # GakumasMI 作者手册 · RC4
 
-适用于 Windows x64、Blender 4.2 / 4.5、插件 1.10.0 RC4 和 Runtime 1.3.0 RC4。**RC4 尚未正式发布。** 本文对应测试包，公开稳定版的界面和可用功能可能不同。九月旧版用户先看 [工程迁移](https://github.com/chihya72/gakumas-modding/wiki/17-%E6%97%A7%E5%B7%A5%E7%A8%8B%E8%BF%81%E7%A7%BB%E4%B8%8E%E7%89%88%E6%9C%AC%E5%85%BC%E5%AE%B9)。
+适用于 Windows x64、Blender 4.2 / 4.5、插件 1.10.0 RC4 和 Runtime 1.3.0 RC4。**本页对应 2026-12-23 更新的 RC4 测试包，尚未正式发布。** 九月旧版用户先看 [工程迁移](https://github.com/chihya72/gakumas-modding/wiki/17-%E6%97%A7%E5%B7%A5%E7%A8%8B%E8%BF%81%E7%A7%BB%E4%B8%8E%E7%89%88%E6%9C%AC%E5%85%BC%E5%AE%B9)。
 
-**只想使用别人制作的 MOD**，看 [安装运行时](https://github.com/chihya72/gakumas-modding/wiki/1-%E5%AE%89%E8%A3%85%E4%B8%8E%E8%B5%84%E6%BA%90) 和 [放置成品](https://github.com/chihya72/gakumas-modding/wiki/8-%E9%98%B6%E6%AE%B55-%E6%A3%80%E6%9F%A5%E4%B8%8E%E5%AF%BC%E5%87%BA)。无需 Blender、Unity 或抓帧。
+**只想使用别人制作的 MOD**，看 [安装运行时](https://github.com/chihya72/gakumas-modding/wiki/1-%E5%AE%89%E8%A3%85%E4%B8%8E%E8%B5%84%E6%BA%90) 和 [放置成品](https://github.com/chihya72/gakumas-modding/wiki/8-%E9%98%B6%E6%AE%B55-%E6%A3%80%E6%9F%A5%E4%B8%8E%E5%AF%BC%E5%87%BA)。无需 Blender 或 Unity。
 
 **第一次制作**，准备一件有 UV、材质、骨架和权重的衣服，先走 01–04 做普通不透明版本。确认游戏中模型方向、动作和颜色正常，再逐项加薄纱和物理。
 
 **从已有工程继续**，直接查 05–09。想给宽袖增加物理，先读 13–14 区分自建链和参考参数，再看 15 的双振袖和手动刷权重示例。
 
+## 本次更新
+
+- **首次制作也能离线完成。** 指定 libraries 后，[按名称选择模型并导入参照](https://github.com/chihya72/gakumas-modding/wiki/14-%E6%8A%93%E5%B8%A7%E4%B8%8E%E6%A8%A1%E5%9E%8B%E6%9F%A5%E6%89%BE)，无需抓帧或安装游戏。实机验证时再用 Runtime。
+- **换装后皮肤发黑。** 保留原 MOD 和 t4 设置，退出游戏并更新 Runtime。参见[复测与日志](https://github.com/chihya72/gakumas-modding/wiki/11-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E6%8E%92%E9%94%99)。
+- **物理融合仍为实验性功能。** 普通制作保持关闭。旧测试包可能显示相同的版本号，请按本次包内说明更新。
+
+## PNG 快速指南
+
+[安装与导出](https://raw.githubusercontent.com/wiki/chihya72/gakumas-modding/images/rc4-install.png) · [直接导入模型](https://raw.githubusercontent.com/wiki/chihya72/gakumas-modding/images/rc4-library.png) · [物理融合面板](https://raw.githubusercontent.com/wiki/chihya72/gakumas-modding/images/rc4-panel.png) · [融合实例](https://raw.githubusercontent.com/wiki/chihya72/gakumas-modding/images/rc4-examples.png) · [肤色复测与日志](https://raw.githubusercontent.com/wiki/chihya72/gakumas-modding/images/rc4-ramp.png)
+
 ## 新手入门
 - [01　安装插件与 Runtime](https://github.com/chihya72/gakumas-modding/wiki/1-%E5%AE%89%E8%A3%85%E4%B8%8E%E8%B5%84%E6%BA%90)
 - [02　下载和设置资源库](https://github.com/chihya72/gakumas-modding/wiki/2-%E6%8F%92%E4%BB%B6%E8%B4%9F%E8%B4%A3%E4%BB%80%E4%B9%88)
-- [03　抓帧与查找目标模型](https://github.com/chihya72/gakumas-modding/wiki/14-%E6%8A%93%E5%B8%A7%E4%B8%8E%E6%A8%A1%E5%9E%8B%E6%9F%A5%E6%89%BE)
+- [03　按名称查找目标模型](https://github.com/chihya72/gakumas-modding/wiki/14-%E6%8A%93%E5%B8%A7%E4%B8%8E%E6%A8%A1%E5%9E%8B%E6%9F%A5%E6%89%BE)
 - [04　制作第一个服装 MOD](https://github.com/chihya72/gakumas-modding/wiki/3-%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B-body)
 
 ## 五阶段制作
